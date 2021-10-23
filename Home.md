@@ -50,4 +50,4 @@ ConsoleFrame.getConsoleFrame().setFrameRelative(cyderFrame);
 ```
 
 ## Logic (back-end)
-Essentially you have complete freedom to design the logic behind your widget. Make sure, however, you follow proper Java programming techniques such as access modifiers, naming conventions, whitespace, grouping, etc. Just be a good programmer and think about how your code could affect others in the future. Lastly, be sure that you search through the methods in the utility classes before writing your own method.
+Essentially you have complete freedom to design the logic behind your widget. Make sure, however, you follow proper Java programming techniques such as access modifiers, naming conventions, whitespace, grouping, etc. Just be a good programmer and think about how your code could affect others in the future. Lastly, be sure that you search through the methods in the utility classes before writing your own methods.
