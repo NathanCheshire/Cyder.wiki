@@ -12,7 +12,7 @@ To get started, you first should create your widget Java class in the ```widgets
 import cyder.ui.*;
 ```
 
-Now you should declare your constructor private to prevent instantiation of your object UNLESS multiple instances of the widget are foreseeable e.g. a weather widget.
+Now you should declare your constructor private to prevent instantiation of your object. If multiple instances of this widget are foreseeable, such as the case for a weather widget, then calling the widget will still utilize a `showGUI()` method. In either case, you should declare either a `public static void showGUI()` method OR a `public void showGUI()` method for the later case. These methods are to be invoked when launching your widget.
 
 ```java
 private Constructor() {}
@@ -46,8 +46,10 @@ Now after all your elements are added to the container, you should set the frame
 
 ```java
 cyderFrame.setVisible(true);
-ConsoleFrame.getConsoleFrame().setFrameRelative(cyderFrame);
+cyderFrame.setLocationRelativeTo(GenesisShare.getDominantFrame());
 ```
+
+As a final note, you should annotate your `showGUI()` method with the `@Widget` annotation. This annotation takes a String object which is the standard way that a user will invoke your `showGUI()` method. For example: `@Widget("weather")`.
 
 ## Logic (back-end)
 Essentially you have complete freedom to design the logic behind your widget. Make sure, however, you follow proper Java programming techniques such as access modifiers, naming conventions, whitespace, grouping, etc. Just be a good programmer and think about how your code could affect others in the future. Lastly, be sure that you search through the methods in the utility classes before writing your own methods.
