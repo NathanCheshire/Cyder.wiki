@@ -28,7 +28,7 @@ cyderFrame.setTitlePosition(CyderFrame.TitlePosition.CENTER);
 In between the setup and the finishing frame statements, you can setup and add other ui elements to the frame instance. For example:
 
 ```java
-CyderButton myButton= new CyderButton("my button title");
+CyderButton myButton = new CyderButton("my button title");
 myButton.addActionListener(e -> {
     //your logic here
 });
