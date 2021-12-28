@@ -18,6 +18,8 @@ Now you should declare your constructor private to prevent instantiation of your
 private Constructor() {}
 ```
 
+Side note, keep in mind it is generally good practice to throw an Exception even if inside a private empty constructor.
+
 Finally, it's time to create your widget. You'll need a ```CyderFrame``` object. There are three constructors which each take a different number of parameters. The one you should pay attention to, however, is the one that takes in a width, height, and ```ImageIcon```. The width and height should be less than the screen width and height (if you wish to you may check these using ```SystemUtil``` to get the screen's dimensions). Afterwards, you should set the title and the title position using the following methods:
 
 ```java
