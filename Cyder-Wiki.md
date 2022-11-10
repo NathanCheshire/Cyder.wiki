@@ -1,0 +1,1 @@
+For design documents, drawings, and other common wiki-related content, please refer to [cyder/markdown](https://github.com/NathanCheshire/Cyder/tree/main/markdown).
